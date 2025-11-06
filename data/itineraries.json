@@ -1,0 +1,83 @@
+[
+    {
+        "bookkey": "/works/OL82537W",
+        "booktitle": "Harry Potter and the Chamber of Secrets",
+        "bookauthor": "J. K. Rowling",
+        "authorkey": "OL23919A",
+        "plandate": "2025-11-11",
+        "plandetails": "I want to read this on a later date",
+        "savedate": "2025-11-06T22:28:34.003Z"
+    },
+    {
+        "bookkey": "/works/OL82563W",
+        "booktitle": "Harry Potter and the Philosopher's Stone",
+        "bookauthor": "J. K. Rowling",
+        "authorkey": "OL23919A",
+        "plandate": "2025-11-15",
+        "plandetails": "I would like to read this next weekend.",
+        "savedate": "2025-11-06T22:28:54.758Z"
+    },
+    {
+        "bookkey": "/works/OL15936512W",
+        "booktitle": "Ready Player One",
+        "bookauthor": "Ernest Cline",
+        "authorkey": "OL6941868A",
+        "plandate": "2025-11-30",
+        "plandetails": "I want to read this book at the end of the month",
+        "savedate": "2025-11-06T22:29:34.864Z"
+    },
+    {
+        "bookkey": "/works/OL20907281W",
+        "booktitle": "Ready Player Two",
+        "bookauthor": "Ernest Cline",
+        "authorkey": "OL6941868A",
+        "plandate": "2025-12-03",
+        "plandetails": "I want to read this book next month",
+        "savedate": "2025-11-06T22:29:45.424Z"
+    },
+    {
+        "bookkey": "/works/OL3998153W",
+        "booktitle": "Spawn collected edition",
+        "bookauthor": "Andrew Grant",
+        "authorkey": "OL2301303A",
+        "plandate": "2025-11-19",
+        "plandetails": "I want to read this later this month",
+        "savedate": "2025-11-06T22:30:58.181Z"
+    },
+    {
+        "bookkey": "/works/OL3411895W",
+        "booktitle": "Stan Lee presents the amazing Spider-Man",
+        "bookauthor": "Stan Lee",
+        "authorkey": "OL560209A",
+        "plandate": "2025-12-10",
+        "plandetails": "I would like to read this later next month",
+        "savedate": "2025-11-06T22:31:36.528Z"
+    },
+    {
+        "bookkey": "/works/OL3411880W",
+        "booktitle": "Son of Origins of Marvel Comics",
+        "bookauthor": "Stan Lee",
+        "authorkey": "OL560209A",
+        "plandate": "2025-12-25",
+        "plandetails": "I would like to read this later next month",
+        "savedate": "2025-11-06T22:31:53.689Z"
+    },
+    {
+        "bookkey": "/works/OL61921W",
+        "booktitle": "Star Wars Trilogy",
+        "bookauthor": "George Lucas",
+        "authorkey": "OL2757704A",
+        "plandate": "2026-01-31",
+        "plandetails": "I would like to read this at the end of the year",
+        "savedate": "2025-11-06T22:32:23.085Z"
+    },
+    {
+        "bookkey": "/works/OL19657298W",
+        "booktitle": "Star Wars - Thrawn - Alliances",
+        "bookauthor": "Timothy Zahn",
+        "authorkey": "OL3315835A",
+        "plandate": "2025-12-02",
+        "plandetails": "I would like to read this next month",
+        "savedate": "2025-11-06T22:32:49.890Z"
+    }
+]
